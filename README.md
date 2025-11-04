@@ -9,7 +9,7 @@ Développeuse Web en reconversion (formation CCI Pro Lyon). Je mets mon expérie
 - Outils : Git / GitHub, VS Code, Docker (bases) — WordPress
 
 ## Projet épinglé
-- [file-rouge — Boucherie](https://github.com/HayatEjm/file-rouge) — projet le plus complet : frontend, logique métier, API et base de données.
+- [file-rouge — Boucherie click&collect](https://github.com/HayatEjm/BoucherieEysa) : frontend, logique métier, API et base de données.
 
 ## Contact
 - Email : hayat [dot] elhajjam [at] gmail [dot] com  
